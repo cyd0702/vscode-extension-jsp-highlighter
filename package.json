@@ -1,0 +1,38 @@
+{
+  "name": "jsp-highlighter",
+  "displayName": "JSP Block Highlighter",
+  "publisher": "YD-CHOI",
+  "description": "Highlights Java code blocks (<% %>) in JSP files",
+  "version": "0.0.1",
+  "engines": { "vscode": "^1.74.0" },
+  "categories": ["Other"],
+  "activationEvents": ["onLanguage:jsp", "onLanguage:html"],
+  "main": "./src/extension.js",
+  "contributes": {
+    "configuration": {
+      "title": "JSP Block Highlighter",
+      "properties": {
+        "jspHighlighter.blockBackground": {
+          "type": "string",
+          "default": "#215404",
+          "description": "Background color for multi-line <% %> blocks"
+        },
+        "jspHighlighter.inlineBackground": {
+          "type": "string",
+          "default": "#1a3a1a",
+          "description": "Background color for inline <%= %> expressions"
+        },
+        "jspHighlighter.inlineBorder": {
+          "type": "string",
+          "default": "1px solid #4caf50",
+          "description": "Border for inline <%= %> expressions"
+        },
+        "jspHighlighter.inlineBorderRadius": {
+          "type": "string",
+          "default": "3px",
+          "description": "Border radius for inline <%= %> expressions"
+        }
+      }
+    }
+  }
+}
